@@ -1,151 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f7f8ff">
-    <meta name="description" content="Marwan Gomaa is a Computer Science student and Full Stack .NET developer in training.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <title>Marwan Gomaa | Full Stack .NET Developer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Marawan Gomaa — Full Stack .NET Developer portfolio.">
+  <title>Marawan Gomaa | Full Stack .NET Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header">
-        <a class="brand" href="#home" aria-label="Marwan Gomaa home">&lt;MG<span>/&gt;</span></a>
-        <nav class="desktop-nav" aria-label="Main navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
-        <div class="header-actions">
-            <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
-                <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-            </button>
-            <button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" title="Open navigation">
-                <span></span><span></span>
-            </button>
+  <div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Marawan Gomaa home"><span class="logo-icon">M<span>G</span></span><span>MARAWAN<span class="cyan">.</span></span></a>
+    <button class="menu-btn" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+      <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-text reveal">
+        <div class="availability"><i></i> OPEN TO INTERNSHIPS & OPPORTUNITIES</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Marawan<br><span class="gradient">Gomaa.</span></h1>
+        <h2>Full Stack <span class="stroke">.NET</span> Developer</h2>
+        <p class="intro">I build modern web experiences and practical software solutions, combining clean interfaces with structured backend development.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work <b>↗</b></a><a class="btn secondary" href="assets/Marawan-Gomaa-CV.pdf" download="Marawan-Gomaa-CV.pdf">Download CV ↓</a></div>
+        <div class="hero-socials" aria-label="Contact and professional profiles">
+          <a href="https://github.com/MarawanGomaaCS" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/marawan-gomaa-964b50336/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="tel:+201208874200">01208874200 ↗</a>
+          <a href="mailto:marwangomaa.cs@gmail.com">Email ↗</a>
         </div>
-    </header>
+        <div class="quick-facts"><span>EGYPT</span><i></i><span>COMPUTER SCIENCE STUDENT</span><i></i><span>GRADUATION 2028</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="ring ring-one"></div><div class="ring ring-two"></div>
+        <div class="photo-shell"><img src="assets/marawan.jpg" alt="Marawan Gomaa" class="profile-photo"><div class="photo-shade"></div></div>
+        <div class="float-card code-card"><b class="code-symbol">&lt;/&gt;</b><span><strong>Code with purpose</strong><small>Learn · Build · Improve</small></span></div>
+        <div class="float-card dot-card"><i></i><span><strong>Full Stack .NET</strong><small>Developer in progress</small></span></div>
+        <div class="visual-caption">CREATIVE THINKING <span>×</span> SOFTWARE ENGINEERING</div>
+      </div>
+      <a class="scroll" href="#about"><span></span> SCROLL TO DISCOVER</a>
+    </section>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-portrait" aria-label="Portrait of Marwan Gomaa">
-                <div class="portrait-frame">
-                    <div class="portrait-fallback" aria-hidden="true">MG</div>
-                    <img src="profile.jpg" alt="Marwan Gomaa" class="portrait" onerror="this.hidden=true">
-                </div>
-            </div>
-            <div class="hero-copy">
-                <p class="hello">Hi, I'm</p>
-                <h1>Marwan <span>Gomaa</span></h1>
-                <p class="role">I'm a <span>Full Stack .NET Developer</span></p>
-                <p class="hero-description">Computer Science student at Zagazig University focused on Full Stack .NET, building skills in C#, ASP.NET, and database-driven web applications.</p>
-                <div class="hero-actions">
-                    <button class="button button-primary" id="download-cv" type="button">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"></path></svg>
-                        Download CV
-                    </button>
-                    <a class="button button-outline" href="#contact">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"></path><path d="m4 7 8 6 8-6"></path></svg>
-                        Contact Me
-                    </a>
-                </div>
-                <div class="social-links" aria-label="Contact links">
-                    <a class="social-link" href="mailto:marwangomaa.cs@gmail.com" aria-label="Email Marwan" title="Email">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"></path><path d="m4 7 8 6 8-6"></path></svg>
-                    </a>
-                    <a class="social-link" href="tel:01208874200" aria-label="Call Marwan" title="Call">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 3a14 14 0 0 1-6-6l3-2-2-5Z"></path></svg>
-                    </a>
-                </div>
-            </div>
-        </section>
+    <section class="section wrap about" id="about">
+      <div class="section-title reveal"><p class="section-label">01 / ABOUT ME</p><h2>Curiosity turns<br><span class="dim">into creation.</span></h2></div>
+      <div class="about-copy reveal">
+        <p class="lead">I enjoy transforming ideas into <span class="gradient">useful digital products.</span></p>
+        <p>I'm Marawan Gomaa, a Computer Science student at Zagazig University with a strong interest in full-stack web development. I work across frontend and backend technologies, and I enjoy understanding how each part of an application fits together.</p>
+        <p>I'm continuously developing my skills through technical training, university study, and hands-on projects. My current direction is building responsive user interfaces and reliable data-driven applications with the .NET ecosystem.</p>
+        <div class="stats"><div><b>2028</b><small>Expected graduation</small></div><div><b>.NET</b><small>Backend focus</small></div><div><b>FULL STACK</b><small>Learning & building</small></div></div>
+      </div>
+    </section>
 
-        <section class="content-section about-section" id="about">
-            <div class="section-heading">
-                <p class="section-kicker">A little about me</p>
-                <h2>Curious by nature.<br><span>Developer in progress.</span></h2>
-            </div>
-            <div class="about-copy">
-                <p>I'm a Computer Science student at Zagazig University with a strong foundation in C#, C++, SQL, and web development. I'm focused on Full Stack .NET and keep growing through hands-on training, academic projects, and plenty of problem-solving.</p>
-                <div class="about-facts">
-                    <div><span class="fact-number">2028</span><span class="fact-label">Expected graduation</span></div>
-                    <div><span class="fact-number">.NET</span><span class="fact-label">Focus area</span></div>
-                    <div><span class="fact-number">DEPI</span><span class="fact-label">Trainee</span></div>
-                </div>
-            </div>
-        </section>
+    <section class="section wrap skills" id="skills">
+      <div class="section-title reveal"><p class="section-label">02 / TECHNICAL TOOLKIT</p><h2>Technology<br><span class="dim">I work with.</span></h2></div>
+      <div class="skills-content">
+        <p class="skills-note reveal">A growing toolkit built through learning, practice, and project work.</p>
+        <div class="skill-grid">
+          <article class="skill-card reveal"><span class="skill-no">01</span><h3>Frontend Development</h3><p>Building clear, responsive, user-focused interfaces.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Responsive Design</span></div></article>
+          <article class="skill-card reveal"><span class="skill-no">02</span><h3>Backend Development</h3><p>Creating application logic and structured web services.</p><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>MVC</span><span>Web API</span><span>Entity Framework Core</span><span>LINQ</span></div></article>
+          <article class="skill-card reveal"><span class="skill-no">03</span><h3>Database & Data</h3><p>Working with relational data and application persistence.</p><div class="tags"><span>SQL</span><span>SQL Server</span><span>Database Design</span><span>CRUD</span></div></article>
+          <article class="skill-card reveal"><span class="skill-no">04</span><h3>Core Concepts & Tools</h3><p>Foundations and tools that support maintainable development.</p><div class="tags"><span>OOP</span><span>Data Structures</span><span>Problem Solving</span><span>Git</span><span>GitHub</span><span>Visual Studio</span></div></article>
+        </div>
+      </div>
+    </section>
 
-        <section class="content-section education-section" id="education">
-            <div class="section-heading compact-heading">
-                <p class="section-kicker">Where I'm studying</p>
-                <h2>Education</h2>
-            </div>
-            <div class="education-detail">
-                <div><h3>Zagazig University</h3><p>Faculty of Science · B.Sc. in Computer Science</p></div>
-                <div class="education-location"><span>Zagazig, Egypt</span><strong>Expected 2028</strong></div>
-            </div>
-        </section>
+    <section class="section wrap projects" id="projects">
+      <div class="projects-heading reveal"><div class="section-title"><p class="section-label">03 / SELECTED PROJECTS</p><h2>From ideas<br><span class="dim">to interfaces.</span></h2></div><p>Academic, practical, and interactive showcase projects. Explore the live front-end demos and inspect the source code on GitHub.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal">
+          <div class="project-visual vita"><div class="grid-lines"></div><div class="vita-logo">✚ <span>VitaCare</span></div><div class="vita-sub">SMART PHARMACY MANAGEMENT</div><div class="pill-shape"></div></div>
+          <div class="project-body"><div class="project-meta"><span>01 / MANAGEMENT SYSTEM</span><span class="status">IN DEVELOPMENT</span></div><h3>VitaCare</h3><p>A team-built pharmacy management system designed around a shared database, covering medicine catalogues, batch and stock tracking, purchasing, sales, returns, prescription checks, and drug-interaction awareness.</p><div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>OOP</span></div><div class="project-links"><a href="https://github.com/EslamElattar-UI/SHR5_SWD5_S1_TEAM5/tree/main/VitaCare_Final" target="_blank" rel="noopener noreferrer">View Source Code ↗</a><span class="link-muted">Demo requires app setup</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual coffee"><div class="coffee-stamp">BREW<br><b>YOUR<br>IDEA.</b></div><span class="art-note">COFFEE WEBSITE CONCEPT</span></div>
+          <div class="project-body"><div class="project-meta"><span>02 / FRONTEND</span><span class="status">PRACTICE PROJECT</span></div><h3>Coffee Website</h3><p>A frontend website concept exploring visual storytelling, layout, and a responsive brand experience.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual bakery"><div class="bakery-sticker">FRESHLY<br><b>BAKED.</b><small>BAKERY STUDIO</small></div><span class="bakery-spark">✳</span></div>
+          <div class="project-body"><div class="project-meta"><span>03 / FRONTEND</span><span class="status">PRACTICE PROJECT</span></div><h3>Bakery Website</h3><p>A product-focused website concept designed to present bakery items with a warm and memorable visual identity.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual image-project taskflow" href="projects/taskflow/index.html" aria-label="Open TaskFlow live demo"><img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1200&q=85" alt="Modern workspace with project planning notes"><span class="image-overlay">INTERACTIVE WEB APP</span></a>
+          <div class="project-body"><div class="project-meta"><span>04 / PRODUCTIVITY</span><span class="status">LIVE DEMO</span></div><h3>TaskFlow</h3><p>A responsive project and task management dashboard with task creation, status filters, progress tracking, and browser-based persistence.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>LocalStorage</span></div><div class="project-links"><a href="projects/taskflow/index.html">Live Demo ↗</a><a href="https://github.com/MarawanGomaaCS" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual image-project shopsphere" href="projects/shopsphere/index.html" aria-label="Open ShopSphere live demo"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85" alt="Contemporary retail store interior"><span class="image-overlay">INTERACTIVE STORE</span></a>
+          <div class="project-body"><div class="project-meta"><span>05 / E-COMMERCE</span><span class="status">LIVE DEMO</span></div><h3>ShopSphere</h3><p>A polished storefront prototype featuring product search, category filters, a working cart, quantity controls, and order summary.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>LocalStorage</span></div><div class="project-links"><a href="projects/shopsphere/index.html">Live Demo ↗</a><a href="https://github.com/MarawanGomaaCS" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div>
+        </article>
+      </div>
+    </section>
 
-        <section class="content-section experience-section" id="experience">
-            <div class="section-heading compact-heading">
-                <p class="section-kicker">Learning in practice</p>
-                <h2>Experience</h2>
-            </div>
-            <div class="experience-list">
-                <article class="experience-item">
-                    <div class="timeline-marker"></div>
-                    <div class="experience-meta"><span>2026 — Present</span><span class="experience-type">Training</span></div>
-                    <h3>Full Stack .NET Trainee</h3>
-                    <p class="organization">Digital Egypt Pioneers Initiative <span>(DEPI)</span></p>
-                    <p>Hands-on training in C#, ASP.NET MVC, ASP.NET Web API, Entity Framework Core, and SQL Server. Applying OOP, database concepts, and problem-solving through practical tasks and projects.</p>
-                </article>
-                <article class="experience-item">
-                    <div class="timeline-marker"></div>
-                    <div class="experience-meta"><span>2025 — Present</span><span class="experience-type">Independent learning</span></div>
-                    <h3>Self-Learning &amp; Academic Training</h3>
-                    <p class="organization">Programming foundations</p>
-                    <p>Developed practical knowledge of C#, C++, SQL, HTML, CSS, and JavaScript. Practiced building web applications, working with relational databases, and applying programming concepts through coding exercises and academic projects.</p>
-                </article>
-            </div>
-        </section>
+    <section class="section wrap education" id="education">
+      <div class="section-title reveal"><p class="section-label">04 / EDUCATION & TRAINING</p><h2>The path<br><span class="dim">I'm on.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-row reveal"><div class="time">2028 · EXPECTED</div><div class="time-content"><span class="timeline-point"></span><h3>B.Sc. in Computer Science</h3><p>Faculty of Science · Zagazig University</p><small>Studying computer science with a focus on programming and software development foundations.</small></div></article>
+        <article class="timeline-row reveal"><div class="time">6-MONTH PROGRAM</div><div class="time-content"><span class="timeline-point"></span><h3>Digital Egypt Pioneers Initiative (DEPI)</h3><p>Full Stack .NET Track</p><small>Professional training and practical learning in full-stack development technologies.</small></div></article>
+        <article class="timeline-row reveal"><div class="time">ONGOING</div><div class="time-content"><span class="timeline-point"></span><h3>Continuous Learning & Projects</h3><p>Self-development · Hands-on practice</p><small>Strengthening technical foundations by applying concepts to practical projects.</small></div></article>
+      </div>
+    </section>
 
-        <section class="content-section skills-section" id="skills">
-            <div class="section-heading compact-heading">
-                <p class="section-kicker">Tools I work with</p>
-                <h2>Technical skills</h2>
-            </div>
-            <div class="skill-groups">
-                <article class="skill-group"><span class="skill-index">01</span><h3>Frontend</h3><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-                <article class="skill-group"><span class="skill-index">02</span><h3>Programming</h3><div class="skill-tags"><span>C#</span><span>C++</span><span>OOP</span></div></article>
-                <article class="skill-group"><span class="skill-index">03</span><h3>Backend &amp; frameworks</h3><div class="skill-tags"><span>ASP.NET MVC</span><span>ASP.NET Web API</span><span>Entity Framework Core</span></div></article>
-                <article class="skill-group"><span class="skill-index">04</span><h3>Database &amp; core</h3><div class="skill-tags"><span>SQL</span><span>SQL Server</span><span>Data Structures</span><span>Problem Solving</span></div></article>
-            </div>
-        </section>
-
-        <section class="content-section contact-section" id="contact">
-            <div class="section-heading compact-heading">
-                <p class="section-kicker">Contact</p>
-                <h2>Let's connect</h2>
-            </div>
-            <div class="contact-actions">
-                <a class="button button-outline" href="mailto:marwangomaa.cs@gmail.com">marwangomaa.cs@gmail.com</a>
-                <a class="button button-outline" href="tel:01208874200">01208874200</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <a class="brand" href="#home">&lt;MG<span>/&gt;</span></a>
-        <p>Made with curiosity in Zagazig, Egypt.</p>
-        <a href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
-    </footer>
-
-    <script src="script.js"></script>
+    <section class="contact-section wrap" id="contact">
+      <div class="contact-box reveal"><div class="contact-glow"></div><p class="section-label">05 / LET'S CONNECT</p><p class="contact-small">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br><span class="gradient">an impact.</span></h2><p class="contact-desc">I'm open to internships, junior opportunities, collaborations, and conversations about building software.</p><a class="btn primary" href="mailto:marwangomaa.cs@gmail.com">Email me <b>↗</b></a>
+        <div class="socials"><a href="mailto:marwangomaa.cs@gmail.com">EMAIL ↗</a><a href="tel:+201208874200">PHONE: 01208874200 ↗</a><a href="assets/Marawan-Gomaa-CV.pdf" download="Marawan-Gomaa-CV.pdf">DOWNLOAD CV ↗</a><a href="https://github.com/MarawanGomaaCS" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/marawan-gomaa-964b50336/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><a class="logo" href="#home"><span class="logo-icon">M<span>G</span></span><span>MARAWAN<span class="cyan">.</span></span></a><span>DESIGNED & BUILT BY MARAWAN GOMAA</span><a href="#home">BACK TO TOP ↑</a><span>© <b id="year"></b></span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
